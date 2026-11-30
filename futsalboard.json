@@ -8,6 +8,13 @@
   },
   "apps": [
     {
+      "name": "Darts Form Check: Throw Coach",
+      "name_ja": "ダーツ フォームチェック：肘の角度とブレをスローで",
+      "icon": "🎯",
+      "android_package": "jp.razuma.dartsform",
+      "ios_id": ""
+    },
+    {
       "name": "Soccer Board: Tactics & Drills",
       "name_ja": "サッカー作戦ボード - 戦術と練習",
       "icon": "⚽",
