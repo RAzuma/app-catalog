@@ -29,6 +29,13 @@
       "ios_id": ""
     },
     {
+      "name": "Protein Counter: Daily Tracker",
+      "name_ja": "タンパク質管理：押すだけの記録と目標",
+      "icon": "🍗",
+      "android_package": "jp.razuma.proteintracker",
+      "ios_id": ""
+    },
+    {
       "name": "Blood Pressure Log & Chart",
       "name_ja": "血圧手帳 - 記録とグラフ",
       "icon": "💓",

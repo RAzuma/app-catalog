@@ -15,6 +15,13 @@
       "ios_id": ""
     },
     {
+      "name": "Protein Counter: Daily Tracker",
+      "name_ja": "タンパク質管理：押すだけの記録と目標",
+      "icon": "🍗",
+      "android_package": "jp.razuma.proteintracker",
+      "ios_id": ""
+    },
+    {
       "name": "Video to MP3: Extract Audio",
       "name_ja": "動画MP3変換 - 音声抽出・切り取り",
       "icon": "🎵",
