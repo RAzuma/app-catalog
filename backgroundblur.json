@@ -36,6 +36,13 @@
       "ios_id": ""
     },
     {
+      "name": "Aligner Tracker & Wear Timer",
+      "name_ja": "マウスピース矯正タイマー：装着時間の管理",
+      "icon": "🦷",
+      "android_package": "jp.razuma.alignertimer",
+      "ios_id": ""
+    },
+    {
       "name": "Blood Pressure Log & Chart",
       "name_ja": "血圧手帳 - 記録とグラフ",
       "icon": "💓",
