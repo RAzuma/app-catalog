@@ -36,6 +36,13 @@
       "ios_id": ""
     },
     {
+      "name": "Noise Reducer: Wind & Video",
+      "name_ja": "ノイズ除去 - 動画の風・雑音を消す",
+      "icon": "🌬️",
+      "android_package": "jp.razuma.noisereducer",
+      "ios_id": ""
+    },
+    {
       "name": "Long Screenshot: Chat & Web",
       "name_ja": "長いスクショ：スクロールキャプチャ",
       "icon": "📜",
