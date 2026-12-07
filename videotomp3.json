@@ -8,6 +8,13 @@
   },
   "apps": [
     {
+      "name": "Long Screenshot: Chat & Web",
+      "name_ja": "長いスクショ：スクロールキャプチャ",
+      "icon": "📜",
+      "android_package": "jp.razuma.longscreenshot",
+      "ios_id": ""
+    },
+    {
       "name": "Volume Booster: Louder Sound",
       "name_ja": "音量ブースター：音を大きく",
       "icon": "📢",
