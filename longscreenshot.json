@@ -29,6 +29,13 @@
       "ios_id": ""
     },
     {
+      "name": "Slowed + Reverb: Sped Up & 8D",
+      "name_ja": "スロー＆リバーブ - 曲の速さ変更・8D",
+      "icon": "🐌",
+      "android_package": "jp.razuma.slowedreverb",
+      "ios_id": ""
+    },
+    {
       "name": "Volume Booster: Louder Sound",
       "name_ja": "音量ブースター：音を大きく",
       "icon": "📢",

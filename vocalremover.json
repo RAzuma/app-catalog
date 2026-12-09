@@ -8,6 +8,13 @@
   },
   "apps": [
     {
+      "name": "Slowed + Reverb: Sped Up & 8D",
+      "name_ja": "スロー＆リバーブ - 曲の速さ変更・8D",
+      "icon": "🐌",
+      "android_package": "jp.razuma.slowedreverb",
+      "ios_id": ""
+    },
+    {
       "name": "Noise Reducer: Wind & Video",
       "name_ja": "ノイズ除去 - 動画の風・雑音を消す",
       "icon": "🌬️",

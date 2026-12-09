@@ -15,6 +15,13 @@
       "ios_id": ""
     },
     {
+      "name": "Slowed + Reverb: Sped Up & 8D",
+      "name_ja": "スロー＆リバーブ - 曲の速さ変更・8D",
+      "icon": "🐌",
+      "android_package": "jp.razuma.slowedreverb",
+      "ios_id": ""
+    },
+    {
       "name": "Video to MP3: Extract Audio",
       "name_ja": "動画MP3変換 - 音声抽出・切り取り",
       "icon": "🎵",
