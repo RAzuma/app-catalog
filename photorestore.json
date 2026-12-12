@@ -15,6 +15,13 @@
       "ios_id": ""
     },
     {
+      "name": "Carousel Cutter: Photo Split",
+      "name_ja": "カルーセル作成：写真を分割・つなげる",
+      "icon": "✂️",
+      "android_package": "jp.razuma.carouselmaker",
+      "ios_id": ""
+    },
+    {
       "name": "Trace Drawing: AR Light Box",
       "name_ja": "なぞり絵 - 写真をなぞって絵の練習",
       "icon": "✏️",

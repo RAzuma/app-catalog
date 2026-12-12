@@ -1,0 +1,214 @@
+{
+  "self": {
+    "name": "Carousel Cutter: Photo Split",
+    "name_ja": "カルーセル作成：写真を分割・つなげる",
+    "icon": "✂️",
+    "android_package": "jp.razuma.carouselmaker",
+    "ios_id": ""
+  },
+  "apps": [
+    {
+      "name": "Blur Background: Bokeh Photo",
+      "name_ja": "背景ぼかし：一眼レフ風の玉ボケ加工",
+      "icon": "✨",
+      "android_package": "jp.razuma.backgroundblur",
+      "ios_id": ""
+    },
+    {
+      "name": "Revive: Restore Old Photos",
+      "name_ja": "写真よみがえり - 修復とカラー化",
+      "icon": "🪄",
+      "android_package": "jp.razuma.photorestore",
+      "ios_id": ""
+    },
+    {
+      "name": "Trace Drawing: AR Light Box",
+      "name_ja": "なぞり絵 - 写真をなぞって絵の練習",
+      "icon": "✏️",
+      "android_package": "jp.razuma.tracedrawing",
+      "ios_id": ""
+    },
+    {
+      "name": "ID Photo Maker: Passport Print",
+      "name_ja": "証明写真 - 履歴書・コンビニ印刷",
+      "icon": "🪪",
+      "android_package": "jp.razuma.idphoto",
+      "ios_id": ""
+    },
+    {
+      "name": "Face Blur: Mosaic & Censor",
+      "name_ja": "顔ぼかし - モザイク・スタンプで顔隠し",
+      "icon": "🙈",
+      "android_package": "jp.razuma.faceblur",
+      "ios_id": ""
+    },
+    {
+      "name": "Kaleidoscope Photo: Mirror",
+      "name_ja": "万華鏡フォト - 写真を万華鏡模様に",
+      "icon": "💠",
+      "android_package": "jp.razuma.kaleidoscopephoto",
+      "ios_id": "id6800789820"
+    },
+    {
+      "name": "Kaleidoscope Camera: Mirror",
+      "name_ja": "万華鏡カメラ - リアルタイム万華鏡",
+      "icon": "🔮",
+      "android_package": "jp.razuma.kaleidoscopecamera",
+      "ios_id": ""
+    },
+    {
+      "name": "Negative Image",
+      "name_ja": "画像の色反転",
+      "icon": "🔄",
+      "android_package": "jp.razuma.negativeimage",
+      "ios_id": "id6444569227"
+    },
+    {
+      "name": "Black and White Photo",
+      "name_ja": "白黒写真変換",
+      "icon": "🎞️",
+      "android_package": "jp.razuma.blackandwhitephoto",
+      "ios_id": "id1663148847"
+    },
+    {
+      "name": "Sepia Photo",
+      "name_ja": "セピア写真変換",
+      "icon": "🟤",
+      "android_package": "jp.razuma.sepiaphoto",
+      "ios_id": "id6741477711"
+    },
+    {
+      "name": "Photo Color Filter",
+      "name_ja": "カラーフィルター加工写真",
+      "icon": "🌈",
+      "android_package": "jp.razuma.photocolorfilter",
+      "ios_id": "id6514320971"
+    },
+    {
+      "name": "Pixel Image Converter",
+      "name_ja": "ピクセル画像変換",
+      "icon": "🔲",
+      "android_package": "jp.razuma.mosaicphotosimple",
+      "ios_id": "id6741770057"
+    },
+    {
+      "name": "Watercolor Photo Processing",
+      "name_ja": "水彩画写真加工",
+      "icon": "🎨",
+      "android_package": "jp.razuma.watercolorphoto",
+      "ios_id": "id6445884413"
+    },
+    {
+      "name": "Pencil Sketch Image",
+      "name_ja": "鉛筆スケッチ画像変換",
+      "icon": "✏️",
+      "android_package": "jp.razuma.sketchphoto",
+      "ios_id": "id6445859102"
+    },
+    {
+      "name": "Illustration Photo - Anime Art",
+      "name_ja": "イラスト風写真加工 - アニメ・漫画風変換",
+      "icon": "🖌️",
+      "android_package": "jp.razuma.posterizephoto",
+      "ios_id": "id6754151559"
+    },
+    {
+      "name": "X-ray Style Photo",
+      "name_ja": "レントゲン写真変換",
+      "icon": "🩻",
+      "android_package": "jp.razuma.xrayphoto",
+      "ios_id": "id6756613640"
+    },
+    {
+      "name": "Thermography Photo",
+      "name_ja": "サーモグラフィー写真変換",
+      "icon": "🌡️",
+      "android_package": "jp.razuma.thermographyphoto",
+      "ios_id": "id6503634118"
+    },
+    {
+      "name": "Night Vision - Photo Filter",
+      "name_ja": "ナイトビジョン写真変換 - 暗視カメラ風",
+      "icon": "🌙",
+      "android_package": "jp.razuma.nightvisionphoto",
+      "ios_id": "id6749543381"
+    },
+    {
+      "name": "VHS Photo - Retro Filter",
+      "name_ja": "VHS写真 - レトロフィルター",
+      "icon": "📼",
+      "android_package": "jp.razuma.vhsphoto",
+      "ios_id": "id6755965383"
+    },
+    {
+      "name": "Low Quality Camera: Tiny Files",
+      "name_ja": "低画質カメラ - 写真と動画を軽く小さく",
+      "icon": "🪶",
+      "android_package": "jp.razuma.lowqualitycamera",
+      "ios_id": "id6800354391"
+    },
+    {
+      "name": "Timestamp Camera: Date & GPS",
+      "name_ja": "タイムスタンプカメラ 日付と位置",
+      "icon": "📅",
+      "android_package": "jp.razuma.timestampcamera",
+      "ios_id": ""
+    },
+    {
+      "name": "Magnifier & Microscope: Light",
+      "name_ja": "拡大鏡＆顕微鏡 - ルーペ・虫眼鏡・ライト付き",
+      "icon": "🔍",
+      "android_package": "jp.razuma.magnifiermicroscope",
+      "ios_id": ""
+    },
+    {
+      "name": "Time Warp Scan: Blue Line Face",
+      "name_ja": "タイムワープスキャン - 青い線で顔が伸びる",
+      "icon": "🌀",
+      "android_package": "jp.razuma.timewarpscan",
+      "ios_id": ""
+    },
+    {
+      "name": "GPS Map Camera: Geotag Photo",
+      "name_ja": "GPSマップカメラ - 位置情報と地図を写真に",
+      "icon": "📍",
+      "android_package": "jp.razuma.gpsmapcamera",
+      "ios_id": ""
+    },
+    {
+      "name": "Time Lapse Camera & Timelapse",
+      "name_ja": "タイムラプスカメラ - 画面オフでも長時間撮影",
+      "icon": "🌅",
+      "android_package": "jp.razuma.timelapsecamera",
+      "ios_id": ""
+    },
+    {
+      "name": "Fisheye Camera: Lens & Video",
+      "name_ja": "魚眼カメラ - 魚眼レンズで写真と動画",
+      "icon": "🐟",
+      "android_package": "jp.razuma.fisheyecamera",
+      "ios_id": "id6827020815"
+    },
+    {
+      "name": "Overlay Camera - Photo Blend",
+      "name_ja": "透かしカメラ - 画像を重ねる",
+      "icon": "🖼️",
+      "android_package": "jp.razuma.overlaycamera",
+      "ios_id": "id6759558148"
+    },
+    {
+      "name": "Dual Camera - Front & Back",
+      "name_ja": "前後カメラ同時撮影・分割 - デュアルカメラ",
+      "icon": "📸",
+      "android_package": "jp.razuma.dualcam",
+      "ios_id": "id6776261972"
+    },
+    {
+      "name": "Mosaic Camera - Pixelate Photo",
+      "name_ja": "モザイクカメラ - モザイク加工・顔隠し",
+      "icon": "🧩",
+      "android_package": "jp.razuma.mosaiccamera",
+      "ios_id": "id6741861983"
+    }
+  ]
+}
