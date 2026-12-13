@@ -15,6 +15,13 @@
       "ios_id": ""
     },
     {
+      "name": "Video Splitter: Split in Order",
+      "name_ja": "動画の分割：長い動画を順番どおりに切り分け",
+      "icon": "✂️",
+      "android_package": "jp.razuma.videosplitter",
+      "ios_id": ""
+    },
+    {
       "name": "Noise Reducer: Wind & Video",
       "name_ja": "ノイズ除去 - 動画の風・雑音を消す",
       "icon": "🌬️",
