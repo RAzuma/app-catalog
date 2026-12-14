@@ -15,6 +15,13 @@
       "ios_id": ""
     },
     {
+      "name": "Frame Step: Frame by Frame",
+      "name_ja": "コマ送り再生：動画のスロー再生・静止画の切り出し",
+      "icon": "⏯️",
+      "android_package": "jp.razuma.framestep",
+      "ios_id": ""
+    },
+    {
       "name": "Video to MP3: Extract Audio",
       "name_ja": "動画MP3変換 - 音声抽出・切り取り",
       "icon": "🎵",

@@ -50,6 +50,13 @@
       "ios_id": ""
     },
     {
+      "name": "Frame Step: Frame by Frame",
+      "name_ja": "コマ送り再生：動画のスロー再生・静止画の切り出し",
+      "icon": "⏯️",
+      "android_package": "jp.razuma.framestep",
+      "ios_id": ""
+    },
+    {
       "name": "Noise Reducer: Wind & Video",
       "name_ja": "ノイズ除去 - 動画の風・雑音を消す",
       "icon": "🌬️",

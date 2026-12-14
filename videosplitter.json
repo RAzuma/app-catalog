@@ -8,6 +8,13 @@
   },
   "apps": [
     {
+      "name": "Frame Step: Frame by Frame",
+      "name_ja": "コマ送り再生：動画のスロー再生・静止画の切り出し",
+      "icon": "⏯️",
+      "android_package": "jp.razuma.framestep",
+      "ios_id": ""
+    },
+    {
       "name": "Velocity Edit: Speed Ramp",
       "name_ja": "動画の速度変更：ベロシティ編集",
       "icon": "⏩",
