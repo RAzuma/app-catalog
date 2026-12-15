@@ -8,6 +8,13 @@
   },
   "apps": [
     {
+      "name": "Hair Color Changer: Live Cam",
+      "name_ja": "髪色チェンジ：髪色シミュレーション",
+      "icon": "💇",
+      "android_package": "jp.razuma.haircolor",
+      "ios_id": ""
+    },
+    {
       "name": "Blur Background: Bokeh Photo",
       "name_ja": "背景ぼかし：一眼レフ風の玉ボケ加工",
       "icon": "✨",
