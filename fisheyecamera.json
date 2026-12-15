@@ -29,6 +29,13 @@
       "ios_id": ""
     },
     {
+      "name": "Photo Shredder: Swipe Cleaner",
+      "name_ja": "写真シュレッダー：スワイプで写真整理",
+      "icon": "🗑️",
+      "android_package": "jp.razuma.photoshredder",
+      "ios_id": ""
+    },
+    {
       "name": "Hair Color Changer: Live Cam",
       "name_ja": "髪色チェンジ：髪色シミュレーション",
       "icon": "💇",
