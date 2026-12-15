@@ -50,6 +50,13 @@
       "ios_id": ""
     },
     {
+      "name": "Redact: Blur & Censor Video",
+      "name_ja": "動画ぼかし：顔モザイクと黒塗り",
+      "icon": "🙈",
+      "android_package": "jp.razuma.redactvideo",
+      "ios_id": ""
+    },
+    {
       "name": "Long Screenshot: Chat & Web",
       "name_ja": "長いスクショ：スクロールキャプチャ",
       "icon": "📜",

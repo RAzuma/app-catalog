@@ -50,6 +50,13 @@
       "ios_id": ""
     },
     {
+      "name": "Redact: Blur & Censor Video",
+      "name_ja": "動画ぼかし：顔モザイクと黒塗り",
+      "icon": "🙈",
+      "android_package": "jp.razuma.redactvideo",
+      "ios_id": ""
+    },
+    {
       "name": "Noise Reducer: Wind & Video",
       "name_ja": "ノイズ除去 - 動画の風・雑音を消す",
       "icon": "🌬️",

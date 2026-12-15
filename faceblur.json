@@ -8,6 +8,13 @@
   },
   "apps": [
     {
+      "name": "Redact: Blur & Censor Video",
+      "name_ja": "動画ぼかし：顔モザイクと黒塗り",
+      "icon": "🙈",
+      "android_package": "jp.razuma.redactvideo",
+      "ios_id": ""
+    },
+    {
       "name": "Blur Background: Bokeh Photo",
       "name_ja": "背景ぼかし - 一眼レフ風の玉ボケ加工",
       "icon": "✨",

@@ -8,6 +8,13 @@
   },
   "apps": [
     {
+      "name": "Redact: Blur & Censor Video",
+      "name_ja": "動画ぼかし：顔モザイクと黒塗り",
+      "icon": "🙈",
+      "android_package": "jp.razuma.redactvideo",
+      "ios_id": ""
+    },
+    {
       "name": "Video Splitter: Split in Order",
       "name_ja": "動画の分割：長い動画を順番どおりに切り分け",
       "icon": "✂️",

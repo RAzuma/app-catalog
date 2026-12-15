@@ -15,6 +15,13 @@
       "ios_id": ""
     },
     {
+      "name": "Redact: Blur & Censor Video",
+      "name_ja": "動画ぼかし：顔モザイクと黒塗り",
+      "icon": "🙈",
+      "android_package": "jp.razuma.redactvideo",
+      "ios_id": ""
+    },
+    {
       "name": "Velocity Edit: Speed Ramp",
       "name_ja": "動画の速度変更：ベロシティ編集",
       "icon": "⏩",
