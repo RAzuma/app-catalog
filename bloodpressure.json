@@ -106,6 +106,13 @@
       "ios_id": ""
     },
     {
+      "name": "MegaMic: Mic to Speaker",
+      "name_ja": "拡声マイク：スマホが拡声器に",
+      "icon": "🎙️",
+      "android_package": "jp.razuma.loudmic",
+      "ios_id": ""
+    },
+    {
       "name": "Speaker Cleaner: Water Eject",
       "name_ja": "スピーカーの水抜き",
       "icon": "💧",

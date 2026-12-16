@@ -85,6 +85,13 @@
       "ios_id": ""
     },
     {
+      "name": "MegaMic: Mic to Speaker",
+      "name_ja": "拡声マイク：スマホが拡声器に",
+      "icon": "🎙️",
+      "android_package": "jp.razuma.loudmic",
+      "ios_id": ""
+    },
+    {
       "name": "Sound Meter: Decibel & Noise",
       "name_ja": "騒音計アプリ - 騒音測定・デシベル・周波数",
       "icon": "🔊",
