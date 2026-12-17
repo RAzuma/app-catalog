@@ -36,6 +36,13 @@
       "ios_id": ""
     },
     {
+      "name": "Height Comparison Wall",
+      "name_ja": "身長比較：柱で背くらべ",
+      "icon": "📏",
+      "android_package": "jp.razuma.heightcompare",
+      "ios_id": ""
+    },
+    {
       "name": "Revive: Restore Old Photos",
       "name_ja": "写真よみがえり - 修復とカラー化",
       "icon": "🪄",

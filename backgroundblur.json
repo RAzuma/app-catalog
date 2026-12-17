@@ -8,6 +8,13 @@
   },
   "apps": [
     {
+      "name": "Height Comparison Wall",
+      "name_ja": "身長比較：柱で背くらべ",
+      "icon": "📏",
+      "android_package": "jp.razuma.heightcompare",
+      "ios_id": ""
+    },
+    {
       "name": "Carousel Cutter: Photo Split",
       "name_ja": "カルーセル作成：写真を分割・つなげる",
       "icon": "✂️",
