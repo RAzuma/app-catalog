@@ -15,6 +15,13 @@
       "ios_id": ""
     },
     {
+      "name": "Night Stack: Low Light Camera",
+      "name_ja": "夜景カメラ：重ね撮りで明るく",
+      "icon": "🌃",
+      "android_package": "jp.razuma.nightmodecamera",
+      "ios_id": ""
+    },
+    {
       "name": "Blur Background: Bokeh Photo",
       "name_ja": "背景ぼかし - 一眼レフ風の玉ボケ加工",
       "icon": "✨",
