@@ -29,6 +29,13 @@
       "ios_id": ""
     },
     {
+      "name": "Color Analysis: Drape Compare",
+      "name_ja": "パーソナルカラー診断：布で見比べ",
+      "icon": "🧣",
+      "android_package": "jp.razuma.personalcolor",
+      "ios_id": ""
+    },
+    {
       "name": "Blur Background: Bokeh Photo",
       "name_ja": "背景ぼかし：一眼レフ風の玉ボケ加工",
       "icon": "✨",

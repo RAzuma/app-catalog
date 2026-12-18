@@ -64,6 +64,13 @@
       "ios_id": ""
     },
     {
+      "name": "Color Analysis: Drape Compare",
+      "name_ja": "パーソナルカラー診断：布で見比べ",
+      "icon": "🧣",
+      "android_package": "jp.razuma.personalcolor",
+      "ios_id": ""
+    },
+    {
       "name": "Revive: Restore Old Photos",
       "name_ja": "写真よみがえり - 修復とカラー化",
       "icon": "🪄",

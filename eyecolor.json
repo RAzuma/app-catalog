@@ -8,6 +8,13 @@
   },
   "apps": [
     {
+      "name": "Color Analysis: Drape Compare",
+      "name_ja": "パーソナルカラー診断：布で見比べ",
+      "icon": "🧣",
+      "android_package": "jp.razuma.personalcolor",
+      "ios_id": ""
+    },
+    {
       "name": "Hair Color Changer: Live Cam",
       "name_ja": "髪色チェンジ：髪色シミュレーション",
       "icon": "💇",
