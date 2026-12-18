@@ -43,6 +43,13 @@
       "ios_id": ""
     },
     {
+      "name": "Not My Word: Imposter Game",
+      "name_ja": "ちがうお題は誰？会話で推理するインポスターゲーム",
+      "icon": "🕵️",
+      "android_package": "jp.razuma.impostorgame",
+      "ios_id": ""
+    },
+    {
       "name": "Kaleidoscope Photo: Mirror",
       "name_ja": "万華鏡フォト - 写真を万華鏡模様に",
       "icon": "💠",

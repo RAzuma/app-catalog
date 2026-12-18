@@ -230,6 +230,13 @@
       "icon": "🔎",
       "android_package": "jp.razuma.hiddenobjects",
       "ios_id": ""
+    },
+    {
+      "name": "Not My Word: Imposter Game",
+      "name_ja": "ちがうお題は誰？会話で推理するインポスターゲーム",
+      "icon": "🕵️",
+      "android_package": "jp.razuma.impostorgame",
+      "ios_id": ""
     }
   ]
 }
