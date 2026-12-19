@@ -244,6 +244,13 @@
       "icon": "🕵️",
       "android_package": "jp.razuma.impostorgame",
       "ios_id": ""
+    },
+    {
+      "name": "Sticky Charades: Forehead Game",
+      "name_ja": "おでこでジェスチャー当て：みんなのジェスチャーゲーム",
+      "icon": "🤔",
+      "android_package": "jp.razuma.charadesgame",
+      "ios_id": ""
     }
   ]
 }

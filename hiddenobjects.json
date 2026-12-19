@@ -15,6 +15,13 @@
       "ios_id": ""
     },
     {
+      "name": "Sticky Charades: Forehead Game",
+      "name_ja": "おでこでジェスチャー当て：みんなのジェスチャーゲーム",
+      "icon": "🤔",
+      "android_package": "jp.razuma.charadesgame",
+      "ios_id": ""
+    },
+    {
       "name": "Trace Drawing: AR Light Box",
       "name_ja": "なぞり絵 - 写真をなぞって絵の練習",
       "icon": "✏️",
