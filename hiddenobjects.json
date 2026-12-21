@@ -8,6 +8,13 @@
   },
   "apps": [
     {
+      "name": "Cube Solver: Mirror & Learn",
+      "name_ja": "キューブ解法ミラー：解き方と練習",
+      "icon": "🧊",
+      "android_package": "jp.razuma.cubesolver",
+      "ios_id": ""
+    },
+    {
       "name": "Not My Word: Imposter Game",
       "name_ja": "ちがうお題は誰？会話で推理するインポスターゲーム",
       "icon": "🕵️",
