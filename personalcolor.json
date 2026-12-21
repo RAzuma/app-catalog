@@ -8,6 +8,13 @@
   },
   "apps": [
     {
+      "name": "Face Shape Lines: Golden Ratio",
+      "name_ja": "顔型診断：黄金比と左右対称",
+      "icon": "👤",
+      "android_package": "jp.razuma.faceshape",
+      "ios_id": ""
+    },
+    {
       "name": "Eye Color Changer: Try On",
       "name_ja": "瞳の色チェンジ：カラコンシミュレーション",
       "icon": "👁️",
