@@ -7,6 +7,13 @@
   },
   "apps": [
     {
+      "name": "Cute Photo Wallpaper Maker",
+      "name_ja": "うちのこ壁紙",
+      "icon": "💖",
+      "android_package": "jp.razuma.petwallpaper",
+      "ios_id": ""
+    },
+    {
       "name": "Face Shape Lines: Golden Ratio",
       "name_ja": "顔型診断：黄金比と左右対称",
       "icon": "👤",

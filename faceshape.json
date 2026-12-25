@@ -8,6 +8,13 @@
   },
   "apps": [
     {
+      "name": "Cute Photo Wallpaper Maker",
+      "name_ja": "うちのこ壁紙",
+      "icon": "💖",
+      "android_package": "jp.razuma.petwallpaper",
+      "ios_id": ""
+    },
+    {
       "name": "Color Analysis: Drape Compare",
       "name_ja": "パーソナルカラー診断：布で見比べ",
       "icon": "🧣",
