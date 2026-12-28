@@ -8,6 +8,13 @@
   },
   "apps": [
     {
+      "name": "Y2K Photo: Flash Filter",
+      "name_ja": "Y2K写真：デジカメ風フラッシュ加工",
+      "icon": "⚡",
+      "android_package": "jp.razuma.y2kphoto",
+      "ios_id": ""
+    },
+    {
       "name": "Blur Background: Bokeh Photo",
       "name_ja": "背景ぼかし：一眼レフ風の玉ボケ加工",
       "icon": "✨",

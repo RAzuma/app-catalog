@@ -7,6 +7,13 @@
   },
   "apps": [
     {
+      "name": "Y2K Photo: Flash Filter",
+      "name_ja": "Y2K写真：デジカメ風フラッシュ加工",
+      "icon": "⚡",
+      "android_package": "jp.razuma.y2kphoto",
+      "ios_id": ""
+    },
+    {
       "name": "Cute Photo Wallpaper Maker",
       "name_ja": "うちのこ壁紙",
       "icon": "💖",
