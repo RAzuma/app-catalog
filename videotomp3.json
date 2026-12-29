@@ -64,6 +64,13 @@
       "ios_id": ""
     },
     {
+      "name": "Phone as Mouse & Keyboard",
+      "name_ja": "スマホでマウスとキーボード",
+      "icon": "🖱️",
+      "android_package": "jp.razuma.phonemouse",
+      "ios_id": ""
+    },
+    {
       "name": "Volume Booster: Louder Sound",
       "name_ja": "音量ブースター：音を大きく",
       "icon": "📢",
